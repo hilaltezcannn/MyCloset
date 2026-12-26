@@ -1,0 +1,14 @@
+import Foundation
+import SwiftData
+
+@Model class Outfit {
+    var name: String
+    var clothes: [Clothing]
+    
+    
+    init(name: String, clothes: [Clothing]) {
+        self.name = name
+        self.clothes = clothes
+    }
+    
+}
